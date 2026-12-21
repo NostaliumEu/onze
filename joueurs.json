@@ -67,7 +67,7 @@
   "champ": "Liga",
   "club": "Betis Balompié",
   "poste": "MIL",
-  "age": 24,
+  "age": 25,
   "num": 10,
   "depuis": 2023
  },
@@ -229,7 +229,7 @@
  },
  {
   "nom": "Adrián Rodríguez",
-  "pop": 2,
+  "pop": 3,
   "nat": "Argentine",
   "cont": "Amérique du Sud",
   "champ": "Liga",
@@ -289,7 +289,7 @@
  },
  {
   "nom": "Aitor Paredes",
-  "pop": 22,
+  "pop": 23,
   "nat": "Espagne",
   "cont": "Europe",
   "champ": "Liga",
@@ -565,7 +565,7 @@
  },
  {
   "nom": "Alessandro Longoni",
-  "pop": 9,
+  "pop": 10,
   "nat": "Italie",
   "cont": "Europe",
   "champ": "Ligue 1",
@@ -721,7 +721,7 @@
  },
  {
   "nom": "Alexander Sørloth",
-  "pop": 50,
+  "pop": 51,
   "nat": "Norvège",
   "cont": "Europe",
   "champ": "Liga",
@@ -757,7 +757,7 @@
  },
  {
   "nom": "Alexis Mac Allister",
-  "pop": 56,
+  "pop": 57,
   "nat": "Argentine",
   "cont": "Amérique du Sud",
   "champ": "Premier League",
@@ -799,7 +799,7 @@
   "champ": "Ligue 1",
   "club": "OGC Nice",
   "poste": "DEF",
-  "age": 32,
+  "age": 33,
   "num": 2,
   "depuis": 2024
  },
@@ -973,7 +973,7 @@
  },
  {
   "nom": "Anan Khalaili",
-  "pop": 16,
+  "pop": 17,
   "nat": "Israël",
   "cont": "Asie",
   "champ": "Premier League",
@@ -1057,7 +1057,7 @@
  },
  {
   "nom": "Andrea Pinamonti",
-  "pop": 20,
+  "pop": 21,
   "nat": "Italie",
   "cont": "Europe",
   "champ": "Serie A",
@@ -1213,7 +1213,7 @@
  },
  {
   "nom": "Anis Mehmeti",
-  "pop": 12,
+  "pop": 13,
   "nat": "Albanie",
   "cont": "Europe",
   "champ": "Premier League",
@@ -1297,7 +1297,7 @@
  },
  {
   "nom": "Anthony Jung",
-  "pop": 15,
+  "pop": 16,
   "nat": "Allemagne",
   "cont": "Europe",
   "champ": "Bundesliga",
@@ -1429,7 +1429,7 @@
  },
  {
   "nom": "Antonín Kinský",
-  "pop": 22,
+  "pop": 23,
   "nat": "Tchéquie",
   "cont": "Europe",
   "champ": "Premier League",
@@ -1741,7 +1741,7 @@
  },
  {
   "nom": "Aymeric Laporte",
-  "pop": 52,
+  "pop": 53,
   "nat": "Espagne",
   "cont": "Europe",
   "champ": "Liga",
@@ -1777,7 +1777,7 @@
  },
  {
   "nom": "Ayyoub Bouaddi",
-  "pop": 36,
+  "pop": 37,
   "nat": "Maroc",
   "cont": "Afrique",
   "champ": "Premier League",
@@ -1879,7 +1879,7 @@
   "champ": "Premier League",
   "club": "Crystal Palace FC",
   "poste": "DEF",
-  "age": 29,
+  "age": 30,
   "num": 33,
   "depuis": 2026
  },
@@ -2029,7 +2029,7 @@
  },
  {
   "nom": "Beñat Gerenabarrena",
-  "pop": 5,
+  "pop": 6,
   "nat": "Espagne",
   "cont": "Europe",
   "champ": "Liga",
@@ -2773,7 +2773,7 @@
  },
  {
   "nom": "Claudio Echeverri",
-  "pop": 29,
+  "pop": 30,
   "nat": "Argentine",
   "cont": "Amérique du Sud",
   "champ": "Premier League",
@@ -2893,7 +2893,7 @@
  },
  {
   "nom": "Cristian Romero",
-  "pop": 47,
+  "pop": 48,
   "nat": "Argentine",
   "cont": "Amérique du Sud",
   "champ": "Liga",
@@ -2929,7 +2929,7 @@
  },
  {
   "nom": "Cucho Hernández",
-  "pop": 34,
+  "pop": 35,
   "nat": "Colombie",
   "cont": "Amérique du Sud",
   "champ": "Liga",
@@ -2953,7 +2953,7 @@
  },
  {
   "nom": "César Palacios",
-  "pop": 15,
+  "pop": 16,
   "nat": "Espagne",
   "cont": "Europe",
   "champ": "Premier League",
@@ -3457,7 +3457,7 @@
  },
  {
   "nom": "Dean Huijsen",
-  "pop": 42,
+  "pop": 43,
   "nat": "Espagne",
   "cont": "Europe",
   "champ": "Liga",
@@ -3673,7 +3673,7 @@
  },
  {
   "nom": "Diego Moreira",
-  "pop": 32,
+  "pop": 33,
   "nat": "Belgique",
   "cont": "Europe",
   "champ": "Serie A",
@@ -3709,7 +3709,7 @@
  },
  {
   "nom": "Diogo Dalot",
-  "pop": 48,
+  "pop": 49,
   "nat": "Portugal",
   "cont": "Europe",
   "champ": "Premier League",
@@ -4081,7 +4081,7 @@
  },
  {
   "nom": "Elif Elmas",
-  "pop": 41,
+  "pop": 42,
   "nat": "Macédoine du Nord",
   "cont": "Europe",
   "champ": "Serie A",
@@ -4153,7 +4153,7 @@
  },
  {
   "nom": "Emiliano Martínez",
-  "pop": 63,
+  "pop": 64,
   "nat": "Argentine",
   "cont": "Amérique du Sud",
   "champ": "Premier League",
@@ -4237,7 +4237,7 @@
  },
  {
   "nom": "Enzo Jeremías Fernández",
-  "pop": 59,
+  "pop": 60,
   "nat": "Argentine",
   "cont": "Amérique du Sud",
   "champ": "Premier League",
@@ -4459,7 +4459,7 @@
   "champ": "Premier League",
   "club": "Newcastle United FC",
   "poste": "DC",
-  "age": 34,
+  "age": 35,
   "num": 5,
   "depuis": 2018
  },
@@ -4633,7 +4633,7 @@
  },
  {
   "nom": "Ferran Torres",
-  "pop": 66,
+  "pop": 67,
   "nat": "Espagne",
   "cont": "Europe",
   "champ": "Ligue 1",
@@ -4651,7 +4651,7 @@
   "champ": "Serie A",
   "club": "AC Milan",
   "poste": "DC",
-  "age": 28,
+  "age": 29,
   "num": 23,
   "depuis": 2021
  },
@@ -4669,7 +4669,7 @@
  },
  {
   "nom": "Fisayo Dele-Bashiru",
-  "pop": 16,
+  "pop": 17,
   "nat": "Nigeria",
   "cont": "Afrique",
   "champ": "Serie A",
@@ -4741,7 +4741,7 @@
  },
  {
   "nom": "Folarin Balogun",
-  "pop": 46,
+  "pop": 47,
   "nat": "États-Unis",
   "cont": "Amérique du Nord",
   "champ": "Ligue 1",
@@ -4831,7 +4831,7 @@
   "champ": "Serie A",
   "club": "Atalanta Bergame",
   "poste": "MIL",
-  "age": 29,
+  "age": 30,
   "num": 19,
   "depuis": 2026
  },
@@ -4939,7 +4939,7 @@
   "champ": "Premier League",
   "club": "Arsenal FC",
   "poste": "DEF",
-  "age": 28,
+  "age": 29,
   "num": 6,
   "depuis": 2020
  },
@@ -5113,7 +5113,7 @@
  },
  {
   "nom": "Geovany Quenda",
-  "pop": 23,
+  "pop": 24,
   "nat": "Portugal",
   "cont": "Europe",
   "champ": "Premier League",
@@ -5359,7 +5359,7 @@
   "champ": "Liga",
   "club": "Club Atlético de Madrid",
   "poste": "ATT",
-  "age": 23,
+  "age": 24,
   "num": 20,
   "depuis": 2020
  },
@@ -5605,7 +5605,7 @@
  },
  {
   "nom": "Harry Kane",
-  "pop": 92,
+  "pop": 93,
   "nat": "Angleterre",
   "cont": "Europe",
   "champ": "Bundesliga",
@@ -5767,7 +5767,7 @@
   "champ": "Liga",
   "club": "RCD Espanyol",
   "poste": "DEF",
-  "age": 23,
+  "age": 24,
   "num": 38,
   "depuis": 2025
  },
@@ -5845,7 +5845,7 @@
  },
  {
   "nom": "Ibai Aguirre",
-  "pop": 3,
+  "pop": 4,
   "nat": "Espagne",
   "cont": "Europe",
   "champ": "Liga",
@@ -6073,7 +6073,7 @@
  },
  {
   "nom": "Ismael Saibari",
-  "pop": 43,
+  "pop": 44,
   "nat": "Maroc",
   "cont": "Afrique",
   "champ": "Bundesliga",
@@ -6277,7 +6277,7 @@
  },
  {
   "nom": "Jacob Greaves",
-  "pop": 12,
+  "pop": 13,
   "nat": "Angleterre",
   "cont": "Europe",
   "champ": "Premier League",
@@ -6343,7 +6343,7 @@
   "champ": "Premier League",
   "club": "Manchester City FC",
   "poste": "ATT",
-  "age": 20,
+  "age": 21,
   "num": 81,
   "depuis": 2023
  },
@@ -7489,7 +7489,7 @@
  },
  {
   "nom": "João Neves",
-  "pop": 48,
+  "pop": 49,
   "nat": "Portugal",
   "cont": "Europe",
   "champ": "Ligue 1",
@@ -7765,7 +7765,7 @@
  },
  {
   "nom": "Jérémy Jacquet",
-  "pop": 25,
+  "pop": 26,
   "nat": "France",
   "cont": "Europe",
   "champ": "Premier League",
@@ -8347,7 +8347,7 @@
   "champ": "Liga",
   "club": "Real Madrid CF",
   "poste": "ATT",
-  "age": 27,
+  "age": 28,
   "num": 10,
   "depuis": 2024
  },
@@ -8449,7 +8449,7 @@
  },
  {
   "nom": "Leif Davis",
-  "pop": 16,
+  "pop": 17,
   "nat": "Angleterre",
   "cont": "Europe",
   "champ": "Premier League",
@@ -8503,7 +8503,7 @@
   "champ": "Bundesliga",
   "club": "VfB Stuttgart",
   "poste": "AD",
-  "age": 20,
+  "age": 21,
   "num": 44,
   "depuis": 2026
  },
@@ -8617,7 +8617,7 @@
  },
  {
   "nom": "Lewis Miley",
-  "pop": 20,
+  "pop": 21,
   "nat": "Angleterre",
   "cont": "Europe",
   "champ": "Premier League",
@@ -8833,7 +8833,7 @@
  },
  {
   "nom": "Lucas Bretelle",
-  "pop": 3,
+  "pop": 4,
   "nat": "France",
   "cont": "Europe",
   "champ": "Ligue 1",
@@ -9229,7 +9229,7 @@
  },
  {
   "nom": "Malik Tillman",
-  "pop": 33,
+  "pop": 34,
   "nat": "États-Unis",
   "cont": "Amérique du Nord",
   "champ": "Bundesliga",
@@ -9253,7 +9253,7 @@
  },
  {
   "nom": "Mamadou Sarr",
-  "pop": 33,
+  "pop": 34,
   "nat": "Sénégal",
   "cont": "Afrique",
   "champ": "Liga",
@@ -9277,7 +9277,7 @@
  },
  {
   "nom": "Manu Koné",
-  "pop": 35,
+  "pop": 36,
   "nat": "France",
   "cont": "Europe",
   "champ": "Serie A",
@@ -9349,7 +9349,7 @@
  },
  {
   "nom": "Manuel Ugarte Ribeiro",
-  "pop": 38,
+  "pop": 39,
   "nat": "Uruguay",
   "cont": "Amérique du Sud",
   "champ": "Premier League",
@@ -9517,7 +9517,7 @@
  },
  {
   "nom": "Marco Palestra",
-  "pop": 23,
+  "pop": 24,
   "nat": "Italie",
   "cont": "Europe",
   "champ": "Premier League",
@@ -9709,14 +9709,14 @@
  },
  {
   "nom": "Mario Vušković",
-  "pop": 11,
+  "pop": 12,
   "nat": "Croatie",
   "cont": "Europe",
   "champ": "Bundesliga",
   "club": "Hambourg SV",
   "poste": "DEF",
   "age": 25,
-  "num": 0,
+  "num": 44,
   "depuis": 2022
  },
  {
@@ -9835,7 +9835,7 @@
   "champ": "Premier League",
   "club": "Arsenal FC",
   "poste": "MIL",
-  "age": 27,
+  "age": 28,
   "num": 8,
   "depuis": 2021
  },
@@ -10117,7 +10117,7 @@
  },
  {
   "nom": "Matthias Ginter",
-  "pop": 53,
+  "pop": 54,
   "nat": "Allemagne",
   "cont": "Europe",
   "champ": "Bundesliga",
@@ -10201,7 +10201,7 @@
  },
  {
   "nom": "Matías Dituro",
-  "pop": 13,
+  "pop": 14,
   "nat": "Argentine",
   "cont": "Amérique du Sud",
   "champ": "Liga",
@@ -10873,7 +10873,7 @@
  },
  {
   "nom": "Morten Hjulmand",
-  "pop": 33,
+  "pop": 34,
   "nat": "Danemark",
   "cont": "Europe",
   "champ": "Liga",
@@ -11101,7 +11101,7 @@
  },
  {
   "nom": "Neil El Aynaoui",
-  "pop": 29,
+  "pop": 30,
   "nat": "Maroc",
   "cont": "Afrique",
   "champ": "Bundesliga",
@@ -11317,7 +11317,7 @@
  },
  {
   "nom": "Nicolás Valentini",
-  "pop": 15,
+  "pop": 16,
   "nat": "Argentine",
   "cont": "Amérique du Sud",
   "champ": "Liga",
@@ -11370,7 +11370,7 @@
   "cont": "Europe",
   "champ": "Serie A",
   "club": "ACF Fiorentina",
-  "poste": "MIL",
+  "poste": "ATT",
   "age": 27,
   "num": 10,
   "depuis": 2025
@@ -11473,7 +11473,7 @@
  },
  {
   "nom": "Nobel Mendy",
-  "pop": 12,
+  "pop": 14,
   "nat": "Sénégal",
   "cont": "Afrique",
   "champ": "Premier League",
@@ -11628,6 +11628,18 @@
   "depuis": 2019
  },
  {
+  "nom": "Olaf Gorter",
+  "pop": 5,
+  "nat": "Pays-Bas",
+  "cont": "Europe",
+  "champ": "Serie A",
+  "club": "Unione Sportiva Lecce",
+  "poste": "MIL",
+  "age": 21,
+  "num": 28,
+  "depuis": 0
+ },
+ {
   "nom": "Oliver Baumann",
   "pop": 38,
   "nat": "Allemagne",
@@ -11725,7 +11737,7 @@
  },
  {
   "nom": "Orlando Gill",
-  "pop": 27,
+  "pop": 28,
   "nat": "Paraguay",
   "cont": "Amérique du Sud",
   "champ": "Ligue 1",
@@ -12349,7 +12361,7 @@
  },
  {
   "nom": "Quentin Ndjantou",
-  "pop": 15,
+  "pop": 16,
   "nat": "France",
   "cont": "Europe",
   "champ": "Ligue 1",
@@ -12505,7 +12517,7 @@
  },
  {
   "nom": "Rayan Cherki",
-  "pop": 50,
+  "pop": 51,
   "nat": "France",
   "cont": "Europe",
   "champ": "Premier League",
@@ -12871,7 +12883,7 @@
   "champ": "Serie A",
   "club": "Genoa CFC",
   "poste": "AD",
-  "age": 18,
+  "age": 19,
   "num": 21,
   "depuis": 2026
  },
@@ -13177,7 +13189,7 @@
  },
  {
   "nom": "Ryunosuke Sato",
-  "pop": 21,
+  "pop": 22,
   "nat": "Japon",
   "cont": "Asie",
   "champ": "Liga",
@@ -13249,7 +13261,7 @@
  },
  {
   "nom": "Salis Abdul Samed",
-  "pop": 25,
+  "pop": 26,
   "nat": "Ghana",
   "cont": "Afrique",
   "champ": "Ligue 1",
@@ -13297,7 +13309,7 @@
  },
  {
   "nom": "Samuel Wiafe",
-  "pop": 3,
+  "pop": 4,
   "nat": "Italie",
   "cont": "Europe",
   "champ": "Serie A",
@@ -13344,6 +13356,18 @@
   "depuis": 2026
  },
  {
+  "nom": "Santiago Castaneda",
+  "pop": 7,
+  "nat": "États-Unis",
+  "cont": "Amérique du Nord",
+  "champ": "Bundesliga",
+  "club": "SC Paderborn 07",
+  "poste": "MIL",
+  "age": 22,
+  "num": 5,
+  "depuis": 2024
+ },
+ {
   "nom": "Santiago Castro",
   "pop": 18,
   "nat": "Argentine",
@@ -13369,7 +13393,7 @@
  },
  {
   "nom": "Santiago Mouriño",
-  "pop": 13,
+  "pop": 14,
   "nat": "Uruguay",
   "cont": "Amérique du Sud",
   "champ": "Liga",
@@ -13603,7 +13627,7 @@
   "champ": "Premier League",
   "club": "Liverpool FC",
   "poste": "DEF",
-  "age": 24,
+  "age": 25,
   "num": 4,
   "depuis": 0
  },
@@ -13735,7 +13759,7 @@
   "champ": "Premier League",
   "club": "Coventry City FC",
   "poste": "ATT",
-  "age": 19,
+  "age": 20,
   "num": 49,
   "depuis": 2026
  },
@@ -13915,7 +13939,7 @@
   "champ": "Premier League",
   "club": "Manchester City FC",
   "poste": "MIL",
-  "age": 19,
+  "age": 20,
   "num": 41,
   "depuis": 0
  },
@@ -14389,7 +14413,7 @@
  },
  {
   "nom": "Trey Nyoni",
-  "pop": 19,
+  "pop": 20,
   "nat": "Angleterre",
   "cont": "Europe",
   "champ": "Premier League",
@@ -14605,7 +14629,7 @@
  },
  {
   "nom": "Vincenzo Grifo",
-  "pop": 27,
+  "pop": 28,
   "nat": "Italie",
   "cont": "Europe",
   "champ": "Bundesliga",
@@ -14665,7 +14689,7 @@
  },
  {
   "nom": "Vladimír Coufal",
-  "pop": 36,
+  "pop": 37,
   "nat": "Tchéquie",
   "cont": "Europe",
   "champ": "Bundesliga",
@@ -14785,7 +14809,7 @@
  },
  {
   "nom": "William Osula",
-  "pop": 25,
+  "pop": 26,
   "nat": "Danemark",
   "cont": "Europe",
   "champ": "Premier League",
@@ -14821,7 +14845,7 @@
  },
  {
   "nom": "Wilson Odobert",
-  "pop": 18,
+  "pop": 19,
   "nat": "France",
   "cont": "Europe",
   "champ": "Premier League",
@@ -14881,7 +14905,7 @@
  },
  {
   "nom": "Yan Diomandé",
-  "pop": 43,
+  "pop": 44,
   "nat": "Côte d'Ivoire",
   "cont": "Afrique",
   "champ": "Liga",
@@ -14929,7 +14953,7 @@
  },
  {
   "nom": "Yasin Ayari",
-  "pop": 35,
+  "pop": 36,
   "nat": "Suède",
   "cont": "Europe",
   "champ": "Premier League",
@@ -15013,7 +15037,7 @@
  },
  {
   "nom": "Yoane Wissa",
-  "pop": 39,
+  "pop": 41,
   "nat": "RD Congo",
   "cont": "Afrique",
   "champ": "Premier League",
